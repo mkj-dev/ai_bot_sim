@@ -32,4 +32,9 @@ class FakeLLM:
 
     def ask_llm(self, system, user):
         self.calls += 1
-        return {"text": f"Test line {self.calls}", "mood": "calm"}
+        return {
+            "action": "say",
+            "target": "all",
+            "text": f"Test line {self.calls}",
+            "mood": "calm",
+        }
