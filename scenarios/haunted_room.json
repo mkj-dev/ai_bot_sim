@@ -1,0 +1,13 @@
+{
+  "name": "haunted_room",
+  "zones": ["bar", "table", "door", "window"],
+  "objects": {"mug": "bar", "lantern": "table", "oujia board": "table", "scarecrow mask": "table", "strange fungus": "door"},
+  "agents": [
+    {"name": "Ada", "persona": "A ghost-hunter. Speaks briefly.", "zone": "table"},
+    {"name": "Boris", "persona": "A cheerful joker and demon hunter who loves teasing friends.", "zone": "table"},
+    {"name": "Celia", "persona": "A curious observer who loves mysteries.", "zone": "bar"},
+    {"name": "Panko", "persona": "A japanese food scientist who loves horror stories.", "zone": "window"},
+    {"name": "Josh", "persona": "A college nerd, very smart but corny.", "zone": "window"},
+    {"name": "Natalie", "persona": "A strange girl with dark energy.", "zone": "door"}
+  ]
+}
