@@ -1,5 +1,6 @@
 # Project
 logs/
+old_project_files/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
